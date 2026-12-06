@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   title: "DMV River Intelligence Network",
   description:
     "A student-led watershed organization making local river data clear for DMV residents.",
+    verification: {
+      google: "1cWAH-0xgOSnZaHOthG1C407k_fN8jTnCgyPLbTPn7w" }
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
