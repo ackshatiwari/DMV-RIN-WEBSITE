@@ -9,7 +9,6 @@ import {
 } from "./components/site";
 import DonationSection from "./components/donation-section";
 
-const dashboardUrl = "https://dmvrin-dashboards.vercel.app/";
 const classInterestUrl = "https://docs.google.com/forms/d/e/1FAIpQLSdMd8KVYsiRM3hEtPA4o8POO3Hsetdlp4K9-8F455L-WtmsPg/viewform?usp=dialog";
 
 export default function Home() {
@@ -18,29 +17,23 @@ export default function Home() {
       <Header />
 
       <main>
-        <Section className="hero-section">
-          <div className="hero">
-            <div>
-              <h1>River data you can actually read.</h1>
-              <p className="lede">
-                A student led watershed organization making local river data
-                clear for DMV residents.
-              </p>
-              <div className="actions">
-                <Button href={dashboardUrl}>Open dashboards</Button>
-                <Button href={classInterestUrl}>Join the class interest list</Button>
-              </div>
+        <section className="class-hero">
+          <div className="class-hero-content">
+            <p className="class-hero-eyebrow">
+              DMV River Intelligence Network · 2027
+            </p>
+            <h1>Code the River Labs.</h1>
+            <h2>Data Science + Hydrology</h2>
+            <p className="class-hero-lede">
+              Code the River Labs is a hands-on class that teaches middle school students how to use statistics and data analytics to form a scientific question and develop a comprehensive research project.
+            </p>
+            <div className="actions">
+              <Button href={classInterestUrl}>Join the class interest list</Button>
+              <Button href="#classes">View class details</Button>
             </div>
-            <WireframeImage
-              alt="Hero image placeholder"
-              height={3}
-              label="[ Hero image ]"
-              src="/hero_image.jpeg"
-              width={4}
-              className="hero-image"
-            />
           </div>
-        </Section>
+
+        </section>
 
         <SponsorMarquee />
 
@@ -122,7 +115,7 @@ export default function Home() {
               width={2}
             />
             <div>
-              <h2>River classes</h2>
+              <h2>Educational Workshops and Programs</h2>
               <p>DMV River Intelligence Network's classes are designed to educate and empower students to become leaders in the field of river conservation and data analysis.</p>
               <p>
                 Code the River Labs is our pioneer class, teaching students how to use statistics and data analytics to form a scientific question and develop a comprehensive research project.

@@ -47,9 +47,9 @@ a {
 }
 
 .wrap {
-  max-width: 1120px;
+  max-width: 1500px;
   margin: 0 auto;
-  padding: 0 32px;
+  padding: 0 16px;
 }
 
 header {
@@ -64,7 +64,7 @@ nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 68px;
+  height: 76px;
   gap: 24px;
 }
 
@@ -72,14 +72,15 @@ nav {
   display: flex;
   align-items: center;
   gap: 10px;
+  font-size: 17px;
   font-weight: var(--weight-bold);
   text-decoration: none;
 }
 
 .logo-mark {
   display: block;
-  width: 28px;
-  height: 28px;
+  width: 32px;
+  height: 32px;
   border: 0;
   background-color: transparent;
   background-image: url("/dmvrin.png");
@@ -97,7 +98,7 @@ nav {
 }
 
 .nav-links a {
-  font-size: 15px;
+  font-size: 17px;
   text-decoration: none;
 }
 
@@ -108,6 +109,7 @@ nav {
   border-radius: var(--button-radius);
   background: var(--accent);
   color: var(--white);
+  font-size: 16px;
   font-weight: var(--weight-semibold);
   text-decoration: none;
   transition:
@@ -125,9 +127,9 @@ nav {
 }
 
 section {
-  padding: 80px 0;
+  padding: 96px 0;
   border-bottom: 1px solid var(--line);
-  scroll-margin-top: 68px;
+  scroll-margin-top: 76px;
 }
 
 main > section:nth-of-type(even) {
@@ -141,11 +143,131 @@ main > section:nth-of-type(even) {
   background-size: 600px 400px;
 }
 
+.class-hero {
+  position: relative;
+  min-height: 660px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(
+      90deg,
+      rgba(14, 42, 58, 0.96) 0%,
+      rgba(14, 42, 58, 0.86) 42%,
+      rgba(26, 106, 153, 0.28) 68%,
+      rgba(14, 42, 58, 0.18) 100%
+    ),
+    url("/code_the_river_labs.png") center 36% / cover no-repeat;
+  color: var(--white);
+  scroll-margin-top: 76px;
+}
+
+.class-hero-content {
+  max-width: 1500px;
+  min-height: 540px;
+  margin: 0 auto;
+  padding: 88px 16px 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.class-hero-eyebrow {
+  margin: 0 0 16px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 16px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.class-hero h1,
+.class-hero h2,
+.class-hero-lede {
+  max-width: 11ch;
+  color: var(--white);
+}
+
+.class-hero h1 {
+  margin-bottom: 10px;
+}
+
+.class-hero h2 {
+  margin: 0 0 16px;
+  width: max-content;
+  max-width: none;
+  font-size: clamp(16px, 4.7vw, 30px);
+  text-wrap: nowrap;
+  white-space: nowrap;
+}
+
+.class-hero-lede {
+  max-width: 34rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 20px;
+  line-height: 1.55;
+}
+
+.class-hero .actions .btn {
+  border-color: var(--white);
+  background: var(--white);
+  color: var(--dark);
+}
+
+.class-hero .actions .btn:last-child {
+  border-color: rgba(255, 255, 255, 0.68);
+  background: rgba(14, 42, 58, 0.28);
+  color: var(--white);
+  backdrop-filter: blur(8px);
+}
+
+.class-registration-bar {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  left: 16px;
+  max-width: 1468px;
+  min-height: 104px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--card-radius);
+  background: rgba(14, 42, 58, 0.82);
+  box-shadow: 0 12px 32px rgba(14, 42, 58, 0.24);
+  backdrop-filter: blur(14px);
+}
+
+.class-registration-bar div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.class-registration-bar strong {
+  font-size: 24px;
+}
+
+.class-registration-bar span {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 15px;
+}
+
+.class-registration-bar .btn {
+  flex: 0 0 auto;
+  border-color: var(--white);
+  background: var(--white);
+  color: var(--dark);
+}
+
 h1 {
   max-width: 14ch;
   margin: 0 0 16px;
   font-family: var(--font-heading);
-  font-size: clamp(42px, 5.4vw, 70px);
+  font-size: clamp(54px, 5.8vw, 82px);
   font-weight: var(--weight-bold);
   letter-spacing: var(--heading-tracking);
   line-height: 1.1;
@@ -154,7 +276,7 @@ h1 {
 h2 {
   margin: 0 0 12px;
   font-family: var(--font-heading);
-  font-size: 30px;
+  font-size: 38px;
   font-weight: var(--weight-bold);
   letter-spacing: var(--heading-tracking);
   line-height: 1.2;
@@ -163,19 +285,20 @@ h2 {
 h3 {
   margin: 16px 0 6px;
   font-family: var(--font-heading);
-  font-size: 20px;
+  font-size: 24px;
   font-weight: var(--weight-bold);
   letter-spacing: var(--heading-tracking);
 }
 
 p {
-  max-width: 60ch;
+  max-width: 70ch;
   margin: 0 0 16px;
+  font-size: 18px;
 }
 
 .lede {
   color: var(--muted);
-  font-size: 19px;
+  font-size: 22px;
 }
 
 .hero {
@@ -205,7 +328,7 @@ p {
 }
 
 .card {
-  padding: 24px;
+  padding: 28px;
   border: 1px solid var(--line);
   border-radius: var(--card-radius);
   background: var(--background);
@@ -244,7 +367,7 @@ p {
 
 .stat strong {
   display: block;
-  font-size: 40px;
+  font-size: 48px;
   font-weight: var(--weight-bold);
 }
 
@@ -516,7 +639,7 @@ main > section.cta-section {
 
 footer {
   padding: 40px 0;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .footer-content {
@@ -579,9 +702,72 @@ input:focus-visible {
   .nav-links {
     display: none;
   }
+
+  .class-hero {
+    min-height: 620px;
+    background-position: 62% center;
+  }
+
+  .class-hero-content {
+    min-height: 500px;
+    padding: 64px 16px 112px;
+  }
+
+  .class-hero h1,
+  .class-hero-lede {
+    max-width: 12ch;
+  }
+
+  .class-hero-lede {
+    max-width: 32rem;
+  }
+
+  .class-registration-bar {
+    min-height: 88px;
+  }
+
+  h1 {
+    font-size: clamp(46px, 12vw, 62px);
+  }
+
+  h2 {
+    font-size: 34px;
+  }
+
+  h3 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 17px;
+  }
+
+  .lede {
+    font-size: 20px;
+  }
 }
 
 @media (max-width: 520px) {
+  .class-hero {
+    min-height: 680px;
+  }
+
+  .class-hero-content {
+    padding-top: 48px;
+  }
+
+  .class-registration-bar {
+    align-items: flex-start;
+  }
+
+  .class-registration-bar strong {
+    font-size: 20px;
+  }
+
+  .class-registration-bar span {
+    display: none;
+  }
+
   .donation-balance-row {
     align-items: flex-start;
     flex-direction: column;
