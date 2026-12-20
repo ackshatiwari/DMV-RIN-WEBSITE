@@ -106,7 +106,7 @@ export default function Home() {
               <p>
                 Founded by <b>Ackshat Tiwari</b>, this chapter focuses on the Potomac River near Little Falls.
               </p>
-              <Button href="#">View chapter page</Button>
+              <Button href="https://dmvrin-dashboards.vercel.app/chapters/pot_river_dc_little_falls_pump_station">View chapter page</Button>
             </Card>
 
           </div>
@@ -128,9 +128,7 @@ export default function Home() {
                 Code the River Labs is our pioneer class, teaching students how to use statistics and data analytics to form a scientific question and develop a comprehensive research project.
               </p>
               <p>
-                <strong>This is an interest list.</strong> Classes are not open
-                for enrollment yet. [ Placeholder: what happens after signing
-                up. ]
+                <strong>This is an interest list.</strong> You will get priority notification when enrollment opens.
               </p>
               <Button href={classInterestUrl}>Join Code the River Labs's Interest List</Button>
             </div>
