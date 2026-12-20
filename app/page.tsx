@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   Button,
   Card,
@@ -199,6 +200,70 @@ export default function Home() {
                 he learned about water quality monitoring. This inspired him to create this organization.
               </p>
             </div>
+          </div>
+          <div className="team-grid">
+            <Card className="team-card">
+              <h3>Code the River Labs Team</h3>
+              <div className="team-members">
+                {[
+                  {
+                    name: "Arnav Seth",
+                    description:
+                      "Arnav joined DMV RIN because he wanted to help in the organization's mission of teaching students how to use statistics and data analysis skills, while strengthening his own capabilities with Pandas and Matplotlib.",
+                  },
+                  {
+                    name: "Tanisi Gowda",
+                    description:
+                      "Tanisi, as a member of Civil Air Patrol, recognizes the importance of data science and AI in today's world. She joined the DMV River Intelligence Network to teach students the fundamentals of AI and data science.",
+                  },
+                ].map((member) => (
+                  <div className="team-member" key={member.name}>
+                    <Image
+                      alt=""
+                      className="team-icon"
+                      height={44}
+                      src="/person_icon.png"
+                      width={44}
+                    />
+                    <div>
+                      <h4>{member.name}</h4>
+                      <p>{member.description}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </Card>
+            <Card className="team-card">
+              <h3>Marketing Team</h3>
+              <div className="team-members">
+                {[
+                  {
+                    name: "Radhika Deshpande",
+                    description:
+                      "Radhika worked on developing the website of a seperatre organization, Green Steps Alliance, creating newsletters, designing promotional materials, and coordinating community outreach. She joined DMV RIN because she is passionate about environmental conservation and community engagement.",
+                  },
+                  {
+                    name: "Ashika Mehta",
+                    description:
+                      "Ashika, as a DECA states finalist, understands the importance of effective marketing and communication. She joined DMV RIN because she believes her skills would help DMV RIN expand its reach, strengthen its brand identity, and build a more engaged audience",
+                  },
+                ].map((member) => (
+                  <div className="team-member" key={member.name}>
+                    <Image
+                      alt=""
+                      className="team-icon"
+                      height={44}
+                      src="/person_icon.png"
+                      width={44}
+                    />
+                    <div>
+                      <h4>{member.name}</h4>
+                      <p>{member.description}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </Card>
           </div>
         </Section>
 
