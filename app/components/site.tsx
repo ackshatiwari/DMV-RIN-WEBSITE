@@ -108,12 +108,14 @@ export function Header() {
 export function SponsorMarquee() {
   const sponsors = [
     {
-      src: "/hack_club_transparent.png",
-      alt: "Hack Club",
+      name: "Hack Club",
+      href: "https://hackclub.com/",
+      className: "sponsor-hack-club",
     },
     {
-      src: "/soaring_eagle_alliance_black_transparent.png",
-      alt: "Soaring Eagle Alliance",
+      name: "Soaring Eagle Alliance",
+      href: "https://soareagle.us/",
+      className: "sponsor-soaring-eagle",
     },
   ];
 
@@ -123,21 +125,23 @@ export function SponsorMarquee() {
         <div className="sponsor-label">Sponsored and Supported by</div>
         <div className="marquee">
           <div className="track">
-            {[0, 1].map((setIndex) => (
+            {[0, 1, 2, 3].map((setIndex) => (
               <div
                 className="sponsor-set"
-                key={setIndex === 0 ? "first-set" : "duplicate-set"}
+                key={`sponsor-set-${setIndex}`}
+                aria-hidden={setIndex > 0}
               >
                 {sponsors.map((sponsor) => (
-                  <WireframeImage
-                    key={`${setIndex}-${sponsor.src}`}
-                    alt={sponsor.alt}
-                    height={56}
-                    label={sponsor.alt}
-                    src={sponsor.src}
-                    width={160}
-                    className="logo-placeholder"
-                  />
+                  <a
+                    className={`sponsor-link ${sponsor.className}`}
+                    href={sponsor.href}
+                    key={`${setIndex}-${sponsor.name}`}
+                    rel="noreferrer"
+                    target="_blank"
+                    tabIndex={setIndex > 0 ? -1 : undefined}
+                  >
+                    {sponsor.name}
+                  </a>
                 ))}
               </div>
             ))}

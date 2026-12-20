@@ -10,6 +10,7 @@ import {
 import DonationSection from "./components/donation-section";
 
 const classInterestUrl = "https://docs.google.com/forms/d/e/1FAIpQLSdMd8KVYsiRM3hEtPA4o8POO3Hsetdlp4K9-8F455L-WtmsPg/viewform?usp=dialog";
+const dashboardUrl = "https://dmvrin-dashboards.vercel.app/";
 
 export default function Home() {
   return (
@@ -34,6 +35,44 @@ export default function Home() {
           </div>
 
         </section>
+
+        <Section className="hero-section">
+          <div className="hero">
+            <div>
+              <p className="hero-eyebrow">About us</p>
+              <h1>River data you can actually read.</h1>
+              <p className="lede">
+                A student led watershed organization making local river data
+                clear for DMV residents.
+              </p>
+              <div className="actions">
+                <Button href={dashboardUrl}>Open dashboards</Button>
+                <Button href={classInterestUrl}>Join the class interest list</Button>
+              </div>
+            </div>
+            <WireframeImage
+              alt="River monitoring dashboard preview"
+              height={3}
+              label="[ Hero image ]"
+              src="/hero_image.jpeg"
+              width={4}
+              className="hero-image"
+            />
+          </div>
+        </Section>
+
+        <nav className="explore-links" aria-label="Explore our programs">
+          <div className="wrap explore-links-grid">
+            <a className="explore-link" href="#dashboards">
+              <span>River dashboards</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a className="explore-link" href="#classes">
+              <span>Educational programs</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </nav>
 
         <SponsorMarquee />
 
@@ -166,12 +205,20 @@ export default function Home() {
         <DonationSection />
 
         <Section id="lead" className="cta-section">
-          <h2>Lead a chapter dashboard</h2>
-          <p>
-            We are looking for students to lead chapter dashboards. You get volunteer hours depending on the amount of work,
-            and you will be featured on our website and social media fro your efforts. Applications are decided on a rolling basis.
-          </p>
-          <Button href="https://docs.google.com/forms/d/e/1FAIpQLSdFtdKmVT25GAiPFtvf1vnVMfYiEcWQybVUBURLLkGX7DV9UA/viewform?usp=dialog">Apply to lead a chapter</Button>
+          <div className="cta-content">
+            <div className="cta-copy">
+              <h2>Lead a chapter dashboard</h2>
+              <p>
+                We are looking for students to lead chapter dashboards. You get
+                volunteer hours depending on the amount of work, and you will be
+                featured on our website and social media for your efforts.
+                Applications are decided on a rolling basis.
+              </p>
+            </div>
+            <Button href="https://docs.google.com/forms/d/e/1FAIpQLSdFtdKmVT25GAiPFtvf1vnVMfYiEcWQybVUBURLLkGX7DV9UA/viewform?usp=dialog">
+              Apply to lead a chapter
+            </Button>
+          </div>
         </Section>
       </main>
 
